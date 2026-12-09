@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MediCare Hospital Appointment Form</title>
+</head>
+
+<body>
+
+<center>
+    <img src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png"
+         width="120" height="120">
+
+    <h1>MEDICARE HOSPITAL</h1>
+    <h3>Multi-Speciality Hospital</h3>
+    <h2>Appointment Booking Form</h2>
+
+    <p>Welcome to MediCare Hospital. Book your appointment here.</p>
+    <p>Email: medicare@gmail.com</p>
+    <p>Contact: 9876543210</p>
+</center>
+
+<hr>
+
+<form>
+
+    <h2>1. Personal Information</h2>
+
+    <label>First Name:</label>
+    <input type="text" name="firstname" placeholder="Enter First Name" required>
+
+    <br><br>
+
+    <label>Last Name:</label>
+    <input type="text" name="lastname" placeholder="Enter Last Name" required>
+
+    <br><br>
+
+    <label>Age:</label>
+    <input type="number" name="age" required>
+
+    <br><br>
+
+    <label>Date of Birth:</label>
+    <input type="date" name="dob" required>
+
+    <br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+
+    <br><br>
+
+    <label>Blood Group:</label>
+    <select name="blood">
+        <option>Select Blood Group</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>O+</option>
+        <option>O-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+    </select>
+
+    <br><br>
+
+    <label>Phone Number:</label>
+    <input type="tel" name="phone" placeholder="Enter Phone Number"
+           pattern="[0-9]{10}" required>
+
+    <br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email" placeholder="Enter Email" required>
+
+    <br><br>
+
+    <label>Address:</label>
+    <br><br>
+    <textarea name="address" rows="4" cols="35"
+              placeholder="Enter Your Address"></textarea>
+
+    <br><br>
+
+    <hr>
+
+    <h2>2. Appointment Details</h2>
+
+    <label>Appointment Type:</label>
+    <input type="radio" name="type" value="New Patient"> New Patient
+    <input type="radio" name="type" value="Follow Up"> Follow Up
+
+    <br><br>
+
+    <label>Appointment Date:</label>
+    <input type="date" name="date" required>
+
+    <br><br>
+
+    <label>Appointment Time:</label>
+    <select name="time">
+        <option>Select Time</option>
+        <option>9 AM - 10 AM</option>
+        <option>10 AM - 11 AM</option>
+        <option>11 AM - 12 PM</option>
+        <option>2 PM - 3 PM</option>
+        <option>3 PM - 4 PM</option>
+        <option>4 PM - 5 PM</option>
+    </select>
+
+    <br><br>
+
+    <hr>
+
+    <h2>3. Doctor Details</h2>
+
+    <label>Choose Department:</label>
+    <select name="department">
+        <option>Select Department</option>
+        <option>Cardiology</option>
+        <option>Neurology</option>
+        <option>Dermatology</option>
+        <option>Orthopedics</option>
+        <option>Pediatrics</option>
+        <option>General Medicine</option>
+        <option>Dental</option>
+        <option>ENT</option>
+    </select>
+
+    <br><br>
+
+    <label>Select Doctor:</label>
+    <select name="doctor">
+        <option>Select Doctor</option>
+        <option>Dr. Arun</option>
+        <option>Dr. Priya</option>
+        <option>Dr. Kumar</option>
+        <option>Dr. Meena</option>
+        <option>Dr. Raj</option>
+        <option>Dr. Divya</option>
+    </select>
+
+    <br><br>
+
+    <hr>
+
+    <h2>4. Medical Information</h2>
+
+    <label>Reason for Appointment:</label>
+    <br><br>
+    <textarea name="reason" rows="4" cols="40"
+              placeholder="Enter Your Problem"></textarea>
+
+    <br><br>
+
+    <label>Do you have any medical problems?</label>
+    <br><br>
+
+    <input type="radio" name="problem" value="Yes"> Yes
+    <input type="radio" name="problem" value="No"> No
+
+    <br><br>
+
+    <label>Medical Details:</label>
+    <br><br>
+    <textarea name="details" rows="3" cols="40"
+              placeholder="Enter Medical Details"></textarea>
+
+    <br><br>
+
+    <label>Are you taking any medicines?</label>
+    <input type="radio" name="medicine" value="Yes"> Yes
+    <input type="radio" name="medicine" value="No"> No
+
+    <br><br>
+
+    <label>Upload Medical Reports:</label>
+    <input type="file" name="report" accept=".pdf,.jpg,.png">
+
+    <br><br>
+
+    <hr>
+
+    <h2>5. Emergency Contact</h2>
+
+    <label>Contact Person Name:</label>
+    <input type="text" name="contact">
+
+    <br><br>
+
+    <label>Relationship:</label>
+    <select name="relationship">
+        <option>Select Relationship</option>
+        <option>Father</option>
+        <option>Mother</option>
+        <option>Brother</option>
+        <option>Sister</option>
+        <option>Friend</option>
+        <option>Other</option>
+    </select>
+
+    <br><br>
+
+    <label>Emergency Phone Number:</label>
+    <input type="tel" name="emergencyphone"
+           pattern="[0-9]{10}">
+
+    <br><br>
+
+    <hr>
+
+    <h2>6. Declaration</h2>
+
+    <input type="checkbox" name="confirm" required>
+    I confirm that all the details given above are correct.
+
+    <br><br>
+
+    <input type="checkbox" name="terms" required>
+    I agree to the terms and conditions.
+
+    <br><br>
+
+    <hr>
+
+    <center>
+        <input type="submit" value="Book Appointment">
+        <input type="reset" value="Reset">
+    </center>
+
+</form>
+
+<hr>
+
+<center>
+    <h2>MEDICARE HOSPITAL</h2>
+    <p>Your Health, Our Priority.</p>
+    <p>Chennai, Tamil Nadu, India</p>
+    <p>Email: medicare@gmail.com</p>
+    <p>Contact: 9876543210</p>
+    <p>Copyright 2026 MediCare Hospital</p>
+</center>
+
+</body>
+</html>
