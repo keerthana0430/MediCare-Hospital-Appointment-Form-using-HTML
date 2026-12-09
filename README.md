@@ -44,6 +44,8 @@ Visual Studio Code is used as the code editor to write, edit, and manage the HTM
 ### Web Browser
 
 Google Chrome or any modern web browser is used to open and view the hospital appointment form.
+<img width="553" height="294" alt="image" src="https://github.com/user-attachments/assets/562d6129-d65a-4207-a902-b5207f2c20b2" />
+
 
 ## Features
 
@@ -70,6 +72,8 @@ The information includes:
 - Phone Number
 - Email Address
 - Residential Address
+- <img width="250" height="382" alt="image" src="https://github.com/user-attachments/assets/ebd41378-9311-478e-9031-014a82be9e34" />
+
 
 ### 3. Appointment Details
 
@@ -81,6 +85,8 @@ Available options include:
 - Follow-up Appointment
 - Preferred Appointment Date
 - Preferred Appointment Time
+- <img width="315" height="146" alt="image" src="https://github.com/user-attachments/assets/222451a8-0817-466b-b8a4-0ec1fff9cdf2" />
+
 
 ### 4. Doctor Details
 
@@ -96,6 +102,8 @@ Available medical departments:
 - General Medicine
 - Dental
 - ENT
+- <img width="279" height="123" alt="image" src="https://github.com/user-attachments/assets/9b08aec2-18c3-4738-ba52-44b43e7a2aaa" />
+
 
 Patients can also select a doctor from the available list.
 
@@ -110,6 +118,8 @@ It includes:
 - Medical Details
 - Current Medication Information
 - Upload Previous Medical Reports
+- <img width="296" height="347" alt="image" src="https://github.com/user-attachments/assets/73c4cd84-c2c3-47e4-a885-d09a8f342e53" />
+
 
 ### 6. Emergency Contact
 
@@ -120,14 +130,20 @@ It includes:
 - Contact Person Name
 - Relationship
 - Emergency Phone Number
+- <img width="327" height="146" alt="image" src="https://github.com/user-attachments/assets/e52f6919-9705-498e-97f0-979ffeaaad00" />
+
 
 ### 7. Declaration
 
 A declaration section is included to confirm that the information provided by the patient is correct.
 
 Patients must agree to the terms and conditions before submitting the form.
+<img width="323" height="113" alt="image" src="https://github.com/user-attachments/assets/a5dca9de-6a15-4665-aa5a-5d0d1ebd99ff" />
+
 
 ### 8. Submit and Reset Buttons
+<img width="204" height="38" alt="image" src="https://github.com/user-attachments/assets/485e6fc5-db1f-480d-9315-4ec81b4defb0" />
+
 
 **Book Appointment:** Allows the user to submit the entered form information.
 
